@@ -1,0 +1,6 @@
+run,iterations,checkpoint,train_mean_reward,successes_of_10,grasps_of_10,train_seconds,median_final_distance_m
+baseline,1001,model_1000.pt,1389.18,10,10,2698,0.0075
+max_iters_500,500,model_499.pt,1252.52,8,10,1370,0.018
+box_target_strong,1001,model_1000.pt,4397.27,10,10,2694,0.018
+qpos_strong,1001,model_1000.pt,4535.88,0,0,2318,0.3855
+gripper_box_zero,1001,model_1000.pt,82.18,0,0,2279,0.3855
